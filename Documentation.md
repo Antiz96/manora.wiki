@@ -7,7 +7,7 @@ It also allows you to select the man page to display through a list of all the a
 
 ## OPTIONS
 
-If no option is passed, prints the list of all the available man pages on the system, allowing you to search and select the one to print as a PDF.  
+If no option is passed, print the list of all the available man pages on the system, allowing you to search and select the one to print as a PDF.  
   
 You can also specify the man page to open directly in the command:
 ```
