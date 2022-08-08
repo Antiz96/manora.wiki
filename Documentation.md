@@ -1,5 +1,5 @@
 ## SYNOPSIS
-pman [OPTION] [MAN PAGE TO DISPLAY]
+zaman [OPTION] [MAN PAGE TO DISPLAY]
 
 ## DESCRIPTION
 A simple tool that prints man pages in a PDF file (with vim keys support) via [Zathura](https://pwmt.org/projects/zathura/) for an easier reading.  
@@ -11,7 +11,7 @@ If no option is passed, print the list of all the available man pages on the sys
   
 You can also specify the man page to open directly in the command:
 ```
-pman ls
+zaman ls
 ```
 
 ### -v, -version
